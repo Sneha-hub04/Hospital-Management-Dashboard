@@ -55,12 +55,12 @@ This project transforms raw hospital operational data from MySQL into interactiv
 ##  Dashboards & Screenshots
 
 <!-- Add screenshot below -->
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20052930.png)
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20052943.png)
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20193410.png)
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20053052.png)
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20053103.png)
-![image](https://github.com/garvitkumbhat619/Hospital_Dashboard/blob/main/Dashboard%20snaps/Screenshot%202025-09-21%20053124.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20052930.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20052943.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20193410.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20053052.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20053103.png)
+![image](Dashboard%20snaps/Screenshot%202025-09-21%20053124.png)
 
 ---
 
@@ -211,3 +211,9 @@ hospital-analytics-dashboard/
 ```
 
 > *Built to bring data-driven decision making to healthcare.*
+
+
+## Contributors
+
+- Sneha Bains ([@Sneha-hub04](https://github.com/Sneha-hub04))
+- Garvit Kumbhat ([@garvitkumbhat619](https://github.com/garvitkumbhat619))
